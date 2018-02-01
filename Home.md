@@ -8,7 +8,7 @@ Welcome to the study_nodes wiki!
 ||[Java8新特性](java8) |
 ||[Java拷贝](java_copy) |
 ||[Final](final) |
-||[Equals和HashCode](Equals and HashCode) |
+||[Equals和HashCode](Equals_and_HashCode) |
 |工具|[Git基础命令](Git)|  
 ||[Maven命令](maven-command)|    
 |框架|[Hadoop学习笔记](Hadoop)|
