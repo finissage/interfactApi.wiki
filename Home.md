@@ -9,6 +9,7 @@ Welcome to the study_nodes wiki!
 ||[Java拷贝](java_copy) |
 ||[Final](final) |
 ||[Equals和HashCode](Equals_and_HashCode) |
+||[volatile和synchroized区别](voletile_and_synchroized) |
 |工具|[Git基础命令](Git)|  
 ||[Maven命令](maven-command)|    
 |框架|[Hadoop学习笔记](Hadoop)|
@@ -16,4 +17,5 @@ Welcome to the study_nodes wiki!
 ||[Redis服务](redis-server)|
 ||[Redis常用命令](redis-command)|
 ||[Rabbitmqadmin常用命令](rabbitmqadmin)|
+||[Nginx](nginx)|
 |数据库|[Mysql](mysql)|
