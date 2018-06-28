@@ -8,6 +8,7 @@
 ||[Final](Java/final) |
 ||[Equals和HashCode](Java/Equals_and_HashCode) |
 ||[volatile和synchroized区别](Java/volatile_and_synchronized) |
+||[抽象类和接口的区别](Java/abstract_inteface)
 |工具|[Git基础命令](Tools/Git)|  
 ||[Maven命令](Tools/maven-command)|    
 |服务|[Hadoop学习笔记](Service/Hadoop)|
@@ -18,5 +19,6 @@
 ||[Nginx](Service/nginx)|
 ||[NginxVariable](Service/nginx-variable)|
 |数据库|[Mysql](mysql)|
+||[事物的特性](transaction)
 |Linux|[linux命令](Linux/linux_commend1)|
 ||[SSH](Linux/SSH)|
