@@ -1,5 +1,3 @@
-Welcome to the study_nodes wiki!
-
 # 开发笔记
 
 |||
@@ -21,3 +19,4 @@ Welcome to the study_nodes wiki!
 ||[NginxVariable](Service/nginx-variable)|
 |数据库|[Mysql](mysql)|
 |Linux|[linux命令](Linux/linux_commend1)|
+||[SSH](Linux/SSH)|
