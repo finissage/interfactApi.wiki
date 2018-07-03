@@ -22,5 +22,8 @@
 ||[NginxVariable](Service/nginx-variable)|
 |数据库|[Mysql](mysql)|
 ||[事物的特性](transaction)
-|Linux|[linux命令](Linux/linux_commend1)|
-||[SSH](./Linux/SSH)|
+
+
+##Linux
+* [linux命令](Linux/linux_commend1)
+* [SSH](./Linux/SSH)
