@@ -272,7 +272,7 @@ public class Singleton {
 
 ## 如果在父类中未子类自动完成所有的 HashCode 和 Equals 实现？ 这么做有何优劣。   
 
-[Equals and HashCode](Equals-and-HashCode)
+[Equals and HashCode](Equals_and_HashCode)
 
 ---
 
