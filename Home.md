@@ -2,13 +2,13 @@
 
 |||
 |:---:|:---|
-|Java|[Java面试题](Java/java) |
-||[Java8新特性](Java/java_8) |
-||[Java拷贝](Java/java_copy) |
-||[Final](Java/final) |
-||[Equals和HashCode](Java/Equals_and_HashCode) |
-||[volatile和synchroized区别](Java/volatile_and_synchronized) |
-||[抽象类和接口的区别](Java/abstract_inteface)|
+|Java|[Java面试题](java) |
+||[Java8新特性](java_8) |
+||[Java拷贝](java_copy) |
+||[Final](final) |
+||[Equals和HashCode](Equals_and_HashCode) |
+||[volatile和synchroized区别](volatile_and_synchronized) |
+||[抽象类和接口的区别](abstract_inteface)|
 |Spring|[SpringCache](/Spring/SpringCache)|
 ||[SpringTask](Spring/SpringTask)|
 |工具|[Git基础命令](Tools/Git)|  
