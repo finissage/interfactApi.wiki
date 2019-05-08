@@ -18,7 +18,7 @@
 ||[Redis服务](Service/redis-server)|
 ||[Redis常用命令](Service/redis-command)|
 ||[Rabbitmqadmin常用命令](Service/rabbitmqadmin)|
-||[Nginx](Service/nginx)|
+||[Nginx](/Service/nginx)|
 ||[NginxVariable](Service/nginx-variable)|
 |数据库|[Mysql](mysql)|
 ||[事物的特性](transaction)
