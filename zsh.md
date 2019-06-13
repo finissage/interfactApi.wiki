@@ -1,6 +1,9 @@
 #  On my Zsh
 > 项目托管地址：https://github.com/robbyrussell/oh-my-zsh
 
+## 最终效果
+![](https://upload-images.jianshu.io/upload_images/2411388-b39ceb1c2dc5a569.png)
+
 # 安装
 
 ## 通过 curl 安装
