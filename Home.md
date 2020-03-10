@@ -27,3 +27,6 @@
 ## Linux
 * [linux命令](Linux/linux_commend1)
 * [SSH](./Linux/SSH)
+
+### Java
+* [接口与抽象类](./Java/abstract_inteface)

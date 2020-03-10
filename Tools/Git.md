@@ -78,8 +78,21 @@ git 的三种状态
 > 创建并切换分支  
 `git checkout -b newBranchName`
 
+> 合并分支(主分支操作, 将开发分支合并到主分支)  
+`git merge 主分支 开发分支`
+
+> 创建远程分支 (将本地分支推送到远程)
+`git push origin branchName`
+
+> 关联远程分支（本地和远程分支都存在）
+`git branch --set-upstream-to=originBeanchName`
+`git branch -u originBeanckName` 
+
 > 删除分支  
 `git branch -d branchName`
 
-> 合并分支(主分支操作, 将开发分支合并到主分支)  
-`git merge 主分支 开发分支`
+> 强制删除本地分支
+`git branch -D branchName`
+
+> 删除远程分支
+`git push origin --delete originBranchName`
