@@ -60,10 +60,10 @@ class Student extends Person { // compilation error：cannot inherit form final 
 7. `final` 类不能被继承
 8. `final` 关键字不能与`finally`关键字，后者用于异常处理
 9. `final`关键字容易与`finalize()`方法搞混，后者是`Object`类中定义的方法，是在垃圾回收之前被`JVM`调用的方法。
-10. 接口中申明的所有变量本身是`final`的。
+10. 接口中声明的所有变量本身是`final`的。
 11. `final`和`abstract`这两个关键字是相反的，`final`类就不可能是`abstract`的。
 12. `final`方法在编译阶段绑定，成为静态绑定(`static bindding`)。
-13. 没有在申明时初始化`final`变量的成为空白`final`变量(`blank final variable`),他们必须在构造器中初始化，或者调用`this()`初始化。不这么做的话，编译器会报错(`final`变量需要进行初始化)。
+13. 没有在声明时初始化`final`变量的成为空白`final`变量(`blank final variable`),他们必须在构造器中初始化，或者调用`this()`初始化。不这么做的话，编译器会报错(`final`变量需要进行初始化)。
 14. 将类、方法、变量申明为`final`能够提高性能，这样`JVM`就会有机会进行估计，然后优化。
 15. 按照`Java`代码惯例，`final`变量是常量，而且通常常量名要大写；
 ```java

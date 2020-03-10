@@ -27,7 +27,7 @@
 
 ## Mysql的四种事物隔离级别
 
-## 1.Serializable(穿行花)
+## 1.Serializable(串行化)
 可避免脏读、不可重复读、幻读的发生。
 
 ## 2.Repeatable Read(可重复读)
