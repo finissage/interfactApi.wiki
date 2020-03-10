@@ -29,4 +29,10 @@
 * [SSH](./Linux/SSH)
 
 ### Java
-* [接口与抽象类](Java/abstract_inteface)
+Java|[Java面试题](java) |
+* [Java8新特性](java_8) 
+* [Java拷贝](java_copy) 
+* [Final](final) 
+* [Equals和HashCode](Equals_and_HashCode) 
+* [volatile和synchroized区别](volatile_and_synchronized) 
+* [抽象类和接口的区别](abstract_inteface)
