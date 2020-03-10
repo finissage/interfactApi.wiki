@@ -29,4 +29,4 @@
 * [SSH](./Linux/SSH)
 
 ### Java
-* [接口与抽象类](./Java/abstract_inteface)
+* [接口与抽象类](Java/abstract_inteface)
