@@ -35,6 +35,7 @@
 
 ## Server
 * [RabbitMQ](RabbitMQ)
+* [RabbitMqAdmin命令](rabbitmqadmin)
 * [RabbitMQCommand](rabbitmq-command)
 
 ## Linux
