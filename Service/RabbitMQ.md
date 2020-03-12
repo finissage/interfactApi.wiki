@@ -21,10 +21,10 @@
 
 ## `RabbitMQ`架构
 `Producer`、`Exchange`、`Binding`、`Queue`、`Consumer`之间的关系
-![Producer、Exchange、Binding、Queue、Consumer关系图](../images/rabbitmq_arc1.jpg)  
+![Producer、Exchange、Binding、Queue、Consumer关系图](https://github.com/finissage/finissage.github.io/blob/master/Images/rabbitmq_arc1.jpg?raw=true)  
 
 `Routing Key`、`Binding Key`、`Exchange Type`的关系
-![`Routing Key`、`Binding Key`、`Exchange Type`](../images/rabbitmq_arc2.png)
+![`Routing Key`、`Binding Key`、`Exchange Type`](https://github.com/finissage/finissage.github.io/blob/master/Images/rabbitmq_arc2.png?raw=true)
 
 
 ## `AMQP`协议和`RabbitMQ`
@@ -76,6 +76,9 @@
     该类型不处理路由键，会吧所有发送到交换器的消息路由到所有绑定的队列中。有点是转发消息最快，性能最好。  
 4. `Handers Exchange`  
     该类型的交换器不以来由路由规则来路由消息，二是根据消息内容中的 `Headers` 属性进行匹配。 `Headers` 类型交换器性能差，在实际中并不常用。  
+
+    `Fanout`、`Direct`、`Topic` 三种`Exchange Type` 关系图
+    ![`Fanout`、`Direct`、`Topic` 三种`Exchange Type` 关系图](https://github.com/finissage/finissage.github.io/blob/master/Images/exchange_type.jpg?raw=true)
 
 ## 过期时间
 **`Time` `To` `Live`， 也就是生存时间，是一条消息在队列中的最大存活时间。单位是毫秒**  
