@@ -1,3 +1,5 @@
+# RabbitMQ CTL (rabbitadmin)
+
 |功能|操作|
 |:---:|:---:|
 |exchange（消息交换机）|[定义](#定义exchange) [查询](#查询exchange) [删除](#删除exchange)|  
@@ -7,7 +9,7 @@
 |user（用户）| [定义](#定义user)[查询](#查询user) [删除](#删除user)|
 |queue （消息）|[发布消息](#发布一条消息) [订阅消息](#消费一条消息)|
 
-# 定义exchange
+## 定义exchange
 
 ```shell
 rabbitmqadmin declare exchange name=test type=direct
@@ -27,7 +29,7 @@ rabbitmqadmin declare exchange name=test type=direct
 - `durable`：Rabbitmq服务重启后`exchange`是否依旧存在
 - `arguments`：交换机的附加键/值参数。
 
-# 查询exchange
+## 查询exchange
 
 ``` shell
 rabbitmqadmin list exchanges
@@ -50,7 +52,7 @@ rabbitmqadmin delete exchange name=test
 **options：**
 - `name`：要删除的`exchange`名称
 
-# 定义queue
+## 定义queue
 *定义一个`queue`成功后，系统会自动定义一个`binding`，`source`指向的是系统默认的`exchange`，名称为空字符串，`type`是`direct`*
 ```shell
 rabbitmqadmin declare queue name=test  
@@ -64,7 +66,7 @@ rabbitmqadmin declare queue name=test
 - `durable`：重新启动 RabbitMQ 服务队列是否依旧存在
 - `arguments`：队列的附加键/值参数。
 
-# 查询queue
+## 查询queue
 
 ```shell
 rabbitmtadmin list queues
@@ -75,7 +77,7 @@ rabbitmtadmin list queues
 - `name`：名称
 - `messages`：信息
 
-# 删除queue
+## 删除queue
 
 ```shell
 rabbitmtadmin delete queue name=test
@@ -86,7 +88,9 @@ rabbitmtadmin delete queue name=test
 **options：**
 - `name`：删除`queue`名称
 
-# 定义binding
+---
+
+## 定义binding
 
 ```shell
 rabbitmqadmin declare binding source=test destination=test
@@ -101,7 +105,7 @@ rabbitmqadmin declare binding source=test destination=test
 - `routing_key`：路由密钥
 - `destination_type`：指定绑定目的的类型（可以为：`queue`，`exchange`）
 
-# 查询binding
+## 查询binding
 
 ```shell
 rabbitmqadmin list bindings
@@ -113,7 +117,7 @@ rabbitmqadmin list bindings
 - `destination`：目标（交换机/消息序列）
 - `routing_key`：路由密钥
 
-# 删除binding
+## 删除binding
 
 ```shell
 rabbitmqadmin delete binding source=test destination_type=queue destination=1111 properties_key=1111
@@ -126,7 +130,10 @@ rabbitmqadmin delete binding source=test destination_type=queue destination=1111
 - `destination`：目的地的名称
 - `properties_key`：经测试，`properties_key`对应的就是 定义`binding`时指定的`routing_key`（非官方定义个人理解及测试）
 
-# 定义vhost
+--- 
+
+
+## 定义vhost
 
 ```shell
 rabbitmqadmin declare vhost name=test
@@ -138,7 +145,7 @@ rabbitmqadmin declare vhost name=test
 - `name`：给`vhost`指定一个名称
 - `tracing`：*暂未找到使用方法*
 
-# 查询vhost
+## 查询vhost
 
 ```shell
 rabbitmqadmin list vhosts
@@ -150,7 +157,7 @@ rabbitmqadmin list vhosts
 - `name`：名称
 - `messages`：信息
 
-# 删除vhost
+## 删除vhost
 
 ```shell
 rabbitmqadmin delete vhost name=test
@@ -161,7 +168,9 @@ rabbitmqadmin delete vhost name=test
 **options：**
 - `name`：要删除的`vhost`名称
 
-# 定义user
+--- 
+
+## 定义user
 
 ```shell
 rabbitmqadmin declare user name=zhangsan password=123456 tags=tags
@@ -173,7 +182,7 @@ rabbitmqadmin declare user name=zhangsan password=123456 tags=tags
 - `password`：密码
 - `tags`：标签
 
-# 查询user
+## 查询user
 
 ```shell
 rabbitmqadmin list users
@@ -187,7 +196,7 @@ rabbitmqadmin list users
 - `password_hash`：哈希密码
 - `tags`：标签
 
-# 删除user
+## 删除user
 
 ```shell
 rabbitmqadmin delete user name=test
@@ -197,7 +206,9 @@ rabbitmqadmin delete user name=test
 **options：**
 - `name`： 指定要删除的用户名名称
 
-# 发布一条消息
+--- 
+
+## 发布一条消息
 
 ```shell
 rabbitmqadmin publish routing_key=1111 payload="hello world"
@@ -211,7 +222,7 @@ rabbitmqadmin publish routing_key=1111 payload="hello world"
 - `payload_encoding`：消息内容编码格式
 - `properties`：暂无查找结果
 
-# 消费一条消息
+## 消费一条消息
 
 ```shell
 rabbitmqadmin get queue=1111 requeue=true
