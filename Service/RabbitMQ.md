@@ -4,7 +4,7 @@
 [`AMQP`协议和`RabbitMQ`](#AMQP协议和RabbitMQ)  
 [用户](#用户)  
 [`Exchange`交换器](#Exchange交换器)  
-[过期时间（`TTL`）](#过期时间（`TTL`）)  
+[过期时间（`TTL`）](#过期时间)  
 [消息确认](#消息确认)  
 [持久化](#持久化)  
 [死信队列](#死信队列)  
@@ -19,6 +19,14 @@
 * 解耦：`A`系统要调用`B` `C`系统，如果将来需要调用`D`系统，使用`mq` `A`系统不需要做更改，订阅就能解决问题
 * 削峰：秒杀场景大量请求直接写入队列中， 队列满了之后直接熔断请求
 
+## `RabbitMQ`架构
+`Producer`、`Exchange`、`Binding`、`Queue`、`Consumer`之间的关系
+![Producer、Exchange、Binding、Queue、Consumer关系图](../images/rabbitmq_arc1.jpg)  
+
+`Routing Key`、`Binding Key`、`Exchange Type`的关系
+![`Routing Key`、`Binding Key`、`Exchange Type`](../images/rabbitmq_arc2.png)
+
+
 ## `AMQP`协议和`RabbitMQ`
 * `Server`: 接受客户端的连接，实现 `AMQP` 实体服务  
 * `Connection`: 连接，应用程序与 `Server` 的网络连接，`TCP`连接。  
@@ -27,10 +35,12 @@
     * `Properties`：为外包装，可以对消息进行修饰，比如消息的优先级、延迟高等特性；  
     * `Body`：就是消息体内容  
 * `Virtual Host`：虚拟主机，用于逻辑隔离。一个虚拟主机里边可以有若干个 `Exchange` 和 `Queue`，同一个虚拟主机里边不能有相同的名称和 `Excange` 或 `Queue`。  
-* `Exchange`：交换机，接受消息，按照路由规则将消息路由到一个或多个队列，如果路由不到，或者返回给生产者，或者直接丢弃，`RabbitMQ` 常用的交换机类型有 `direci`、`topic`、`fanout`、`headers`四种，后面详细介绍。  
+* [`Exchange`](#Exchange交换器)：交换机，接受消息，按照路由规则将消息路由到一个或多个队列，如果路由不到，或者返回给生产者，或者直接丢弃，`RabbitMQ` 常用的交换机类型有 `direci`、`topic`、`fanout`、`headers`四种，后面详细介绍。  
 * `Binding`：绑定，交换器和消息队列之间的虚拟链接， 绑定中可以包含一个或多个 `RoutingKey`。  
 * `RoutingKey`： 路由键，身缠这将消息发送给交换器的时候，会发送一个 `RoutingKey`，用来指定路由规则，这样交换器就知道吧消息发送到那个队列。路由键通常为一个“.”分割的字符串，例如“`com`.`name`”。  
 * `Queue`： 消息队列，用来保存消息，共消费者消费。 
+
+
 
 |概念|详解|  
 |:--:|:--:|  
@@ -67,7 +77,7 @@
 4. `Handers Exchange`  
     该类型的交换器不以来由路由规则来路由消息，二是根据消息内容中的 `Headers` 属性进行匹配。 `Headers` 类型交换器性能差，在实际中并不常用。  
 
-## 过期时间（`TTL`）
+## 过期时间
 **`Time` `To` `Live`， 也就是生存时间，是一条消息在队列中的最大存活时间。单位是毫秒**  
 `RabbitMQ` 可以对消息和队列设置 `TTL`  
 1.  消息过期时间  
